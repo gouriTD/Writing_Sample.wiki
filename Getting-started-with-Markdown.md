@@ -1,4 +1,10 @@
 # Getting started with Markdown
+
+# Table of contents:
+1. [Headings](#headings-in-markdown)
+2. [Tables](#tables-in-markdown-)
+3. [Contact](#contact-)
+
 ## Headings in Markdown: 
 In markdown we have different heading variations supported from h1 to h6 which are shown as below:
 
@@ -46,4 +52,5 @@ The text in the table columns can be left , centre and right aligned, eg: shown 
 | Code block | code sample | written using back ticks |
 
 
+## Contact :
 **Contact** : [gouri30@gmail.com](mailto:gouri30@gmail.com) 
