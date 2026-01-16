@@ -44,3 +44,6 @@ The text in the table columns can be left , centre and right aligned, eg: shown 
 | Heading | Title | h1-h6 |
 | Paragraph | Text | sample text |
 | Code block | code sample | written using back ticks |
+
+
+**Contact** : [gouri30@gmail.com](mailto:gouri30@gmail.com) 
