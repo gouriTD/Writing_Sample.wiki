@@ -103,6 +103,13 @@
 **I love markdown** 😍
 **Learning is so enjoying**😇
 
+## Youtube with thumbnail
+<div align="left">
+   <a href="https://www.youtube.com/watch?v=hNuAv-42jzY">
+     <img src="https://i.ytimg.com/vi/hNuAv-42jzY/maxresdefault.jpg" width="300" height="200" alt="thumbnail"/>
+   </a>
+</div>
+
 ## Contact :
 **Contact** : [gouri30@gmail.com](mailto:gouri30@gmail.com) 
 
