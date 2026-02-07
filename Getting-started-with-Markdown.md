@@ -3,12 +3,15 @@
 > *Read time 5 mins*
 
 # Table of contents:
-1. [Headings](#headings-in-markdown)
-2. [Tables](#tables-in-markdown-)
-3. [Contact](#contact-)
+1. [Headings](#headings)
+2. [Text Formatting](#text-formatting)
+3. [Code Block](#code-block)
+4. [Tables](#tables)
+5. [Contact](#contact-)
+6. [Reference](#references-)
 
 ## Headings: 
-> Below shows different heading variations supported from h1 to h6
+> Below shows different heading variations from h1 to h6
 
 # heading - h1
 ## heading - h2
@@ -30,8 +33,28 @@
 | Superscript | x<sup>n</sup>, x<sup>3</sup>+1 |
 | Subscript | H<sub>2</sub>O, CO<sub>2</sub> |
 
+## Code Block  
+```json
+{
+  "name": "Markdown Guide",
+  "version": "1.0",
+  "isPublic": true,
+  "topics": [
+    "Headings",
+    "Text Formatting",
+    "Lists",
+    "Tables"
+  ],
+  "author": {
+    "name": "test",
+    "email": "test@example.com"
+  }
+}
+
+```
+
 ## Tables:
-> An example of a default table is:  
+> An example of a <mark>default table</mark>:  
 
 | Key | Description |
  --- | ---
@@ -39,9 +62,9 @@
 | Syntax | For syntax we have to create the heading using |<space><text><space>| , before creating rows with content we need to add the following separator: |<space>---<space>|
 | Variations | This is the default variation of table supported |
 
-> The text in the table columns can be left , centre and right aligned, eg: shown below:
+> The text in the table columns can be <mark>left , centre and right aligned,</mark> eg: shown below:
 
-**Example 1**
+*Example 1: <mark>left aligned text</mark>*
 
 
 | Concept | Description | Example |
@@ -50,7 +73,7 @@
 | Paragraph | Text | sample text |
 | Code block | code sample | written using back ticks |
 
-*Example 2*
+*Example 2: <mark>center aligned text</mark>*
 
 | Concept | Description | Example |
  :---: | :---: | :---:
@@ -58,7 +81,7 @@
 | Paragraph | Text | sample text |
 | Code block | code sample | written using back ticks |
 
-*Example 3*
+*Example 3: <mark>right aligned text</mark>*
 
 | Concept | Description | Example |
  ---: | ---: | ---:
@@ -66,6 +89,12 @@
 | Paragraph | Text | sample text |
 | Code block | code sample | written using back ticks |
 
+## Links
+[Open Google link](https://www.google.com)  
+[Open Udemy](https://www.udemy.com/)  
+
+## Images  
+![alt-text](url)
 
 ## Contact :
 **Contact** : [gouri30@gmail.com](mailto:gouri30@gmail.com) 
