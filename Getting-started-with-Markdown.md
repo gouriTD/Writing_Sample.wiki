@@ -1,12 +1,14 @@
 # Getting started with Markdown
+> This page describes different formatting elements used in Markdown.  
+> *Read time 5 mins*
 
 # Table of contents:
 1. [Headings](#headings-in-markdown)
 2. [Tables](#tables-in-markdown-)
 3. [Contact](#contact-)
 
-## Headings in Markdown: 
-In markdown we have different heading variations supported from h1 to h6 which are shown as below:
+## Headings: 
+> Below shows different heading variations supported from h1 to h6
 
 # heading - h1
 ## heading - h2
@@ -16,15 +18,28 @@ In markdown we have different heading variations supported from h1 to h6 which a
 ###### heading - h6
 ####### heading - h7 -> This heading is not rendered because only h1–h6 are supported.
 
-## Tables in Markdown :
-An example of a default table is:
+## Text Formatting
+| Text formatting style | Example |
+| --------------------- | ------- |
+| Italics | *Italics* |
+| Bold | **Bold** |
+| Bold with Italics | ***Bold with Italics*** |
+| Strike through | ~~Strike-through~~  |
+| Inline code | `let mystring = "hello world"` |
+| Text Highlighting | <mark>Highlighted</mark> |
+| Superscript | x<sup>n</sup>, x<sup>3</sup>+1 |
+| Subscript | H<sub>2</sub>O, CO<sub>2</sub> |
+
+## Tables:
+> An example of a default table is:  
+
 | Key | Description |
  --- | ---
 | Concept | This is how tables are built using markdown. use the following syntax to achieve the following design |
 | Syntax | For syntax we have to create the heading using |<space><text><space>| , before creating rows with content we need to add the following separator: |<space>---<space>|
 | Variations | This is the default variation of table supported |
 
-The text in the table columns can be left , centre and right aligned, eg: shown below:
+> The text in the table columns can be left , centre and right aligned, eg: shown below:
 
 **Example 1**
 
