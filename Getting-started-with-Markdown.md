@@ -94,7 +94,10 @@
 [Open Udemy](https://www.udemy.com/)  
 
 ## Images  
-![alt-text](url)
+![Aurora](https://github.com/gouriTD/Writing_Sample/blob/main/Aurora_image.jpg)  
+
+>Markdown does not support image resizing natively. Use HTML <img> tags to control image dimensions as shown below.  
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/Aurora_image.jpg" alt="Aurora" width="400" />
 
 ## Contact :
 **Contact** : [gouri30@gmail.com](mailto:gouri30@gmail.com) 
