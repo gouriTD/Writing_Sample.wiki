@@ -7,6 +7,11 @@
 2. [Text Formatting](#text-formatting)
 3. [Code Block](#code-block)
 4. [Tables](#tables)
+6. [Lists](#lists)
+7. [Links](#links)
+8. [Images](#images)
+9. [Emojis](#emojis)
+10. [Youtube video with thumbnail](#youtube-with-thumbnail)
 5. [Contact](#contact-)
 6. [Reference](#references-)
 
@@ -88,6 +93,24 @@
 | Heading | Title | h1-h6 |
 | Paragraph | Text | sample text |
 | Code block | code sample | written using back ticks |
+
+## Lists
+> There are 2 variations of lists available, ordered and unordered list , with examples shown below:
+
+*Ordered List*
+1. Item 1  
+2. Item 2   
+   2.1 Item 2.1  
+   2.2 Item 2.2  
+   2.3 Item 2.3  
+
+*Unordered List*
+- Item1  
+- Item2  
+  - Item 2.1  
+  - Item 2.2   
+    - Item 2.2.1
+    - Item 2.2.2
 
 ## Links
 [Open Google link](https://www.google.com)  
