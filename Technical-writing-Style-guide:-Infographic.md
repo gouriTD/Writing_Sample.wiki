@@ -1,0 +1,1 @@
+![style-guide](https://github.com/gouriTD/Writing_Sample/blob/main/Tech_writing_style_guide.png)
