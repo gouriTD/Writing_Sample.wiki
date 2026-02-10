@@ -1,0 +1,1 @@
+![Pillars-of-tech-writing](https://github.com/gouriTD/Writing_Sample/blob/main/pillars.png)
