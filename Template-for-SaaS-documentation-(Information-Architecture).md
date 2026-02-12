@@ -31,36 +31,36 @@
 
 ### 2. User Guide (Feature Documentation)
 
-Organized by workflows, not features.
+Organized by workflows, not features.  
 
-  a) Dashboards (Give a background info on the Dashboards and how to get to it. Add screenshots)
-  b) How to create dashboards?
-  c) How to add widgets ?
-  d) How to customise layouts ?
-  e) How to save templates ?
-  f) How to generate reports ?
-  g) How to schedule reports ?
-  h) How to import and export data ?
-  i) Data management techniques.
-  j) How to transform and validate data ?
-  k) Adding comments.
+  a) Dashboards (Give a background info on the Dashboards and how to get to it. Add screenshots)  
+  b) How to create dashboards?  
+  c) How to add widgets ?  
+  d) How to customise layouts ?  
+  e) How to save templates ?  
+  f) How to generate reports ?  
+  g) How to schedule reports ?  
+  h) How to import and export data ?  
+  i) Data management techniques.  
+  j) How to transform and validate data ?  
+  k) Adding comments.  
 
 ### 3. Administration (Admin-Focused Section)
 
-Only relevant to account owners and IT.
+Only relevant to account owners and IT.  
 
-  a) Organisation Settings
-  b) Billing
-  c) Subscription plans
-  d) Usage limits
-  e) User & Access Management
-  f) Roles & permissions
-  g) SSO configuration
-  h) SCIM provisioning
-  i) Security
-  j) Data encryption
-  k) Audit logs
-  l) Compliance (SOC2, GDPR)
+  a) Organisation Settings  
+  b) Billing  
+  c) Subscription plans  
+  d) Usage limits  
+  e) User & Access Management 
+  f) Roles & permissions  
+  g) SSO configuration  
+  h) SCIM provisioning  
+  i) Security  
+  j) Data encryption  
+  k) Audit logs  
+  l) Compliance (SOC2, GDPR)  
 
 ### 4. Developer Documentation (Technical Audience)
 
@@ -81,14 +81,14 @@ Separated clearly from general user docs.
  e) Example response
  f) Error codes
 
-### 5. Integrations (SaaS users often search for integrations first.)
+### 5. Integrations (SaaS users often search for integrations first.)  
 
- a) Native Integrations
- b) Salesforce Integration
- c) HubSpot Integration
- d) Slack Integration
- e) Zapier
- f) Custom Integrations
+ a) Native Integrations  
+ b) Salesforce Integration  
+ c) HubSpot Integration    
+ d) Slack Integration  
+ e) Zapier  
+ f) Custom Integrations  
 
 Each integration page includes:
 
@@ -137,10 +137,10 @@ Chronological and filterable.
    - Bug fixes
    - Deprecations
 
-### 8. Reference (Non-task-based material.)
+### 8. Reference (Non-task-based material.)  
 
- a) Glossary
- b) Keyboard Shortcuts
- c) Limits & Quotas
- d) Data Retention Policy
- e) Legal & Compliance
+ a) Glossary  
+ b) Keyboard Shortcuts  
+ c) Limits & Quotas  
+ d) Data Retention Policy  
+ e) Legal & Compliance  
