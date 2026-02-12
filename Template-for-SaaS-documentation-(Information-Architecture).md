@@ -29,217 +29,118 @@
    2. Set permissions
    3. Configure notifications
 
-2. User Guide (Feature Documentation)
+### 2. User Guide (Feature Documentation)
 
 Organized by workflows, not features.
 
-Dashboards
+  a) Dashboards (Give a background info on the Dashboards and how to get to it. Add screenshots)
+  b) How to create dashboards?
+  c) How to add widgets ?
+  d) How to customise layouts ?
+  e) How to save templates ?
+  f) How to generate reports ?
+  g) How to schedule reports ?
+  h) How to import and export data ?
+  i) Data management techniques.
+  j) How to transform and validate data ?
+  k) Adding comments.
 
-Creating dashboards
-
-Adding widgets
-
-Customizing layouts
-
-Saving templates
-
-Reports
-
-Creating reports
-
-Scheduling reports
-
-Exporting data
-
-Data Management
-
-Importing data
-
-Data transformation
-
-Data validation
-
-Collaboration
-
-Sharing dashboards
-
-Commenting
-
-Role-based access
-
-💡 IA Principle Used: Group by user tasks instead of internal feature names.
-
-3. Administration (Admin-Focused Section)
+### 3. Administration (Admin-Focused Section)
 
 Only relevant to account owners and IT.
 
-Organization Settings
+  a) Organisation Settings
+  b) Billing
+  c) Subscription plans
+  d) Usage limits
+  e) User & Access Management
+  f) Roles & permissions
+  g) SSO configuration
+  h) SCIM provisioning
+  i) Security
+  j) Data encryption
+  k) Audit logs
+  l) Compliance (SOC2, GDPR)
 
-Billing
-
-Subscription plans
-
-Usage limits
-
-User & Access Management
-
-Roles & permissions
-
-SSO configuration
-
-SCIM provisioning
-
-Security
-
-Data encryption
-
-Audit logs
-
-Compliance (SOC2, GDPR)
-
-💡 IA Principle Used: Segment by persona (Admins vs Regular Users).
-
-4. Developer Documentation (Technical Audience)
+### 4. Developer Documentation (Technical Audience)
 
 Separated clearly from general user docs.
 
-API Overview
+ a) API Overview
 
-Authentication
+ 1) Authentication
+ 2) Base URL
+ 3) Rate limits
 
-Base URL
+ b) Endpoints 
+  Each endpoint contains:
+  Description
+  Parameters table
+ c) Methods
+ d) Example request
+ e) Example response
+ f) Error codes
 
-Rate limits
+### 5. Integrations (SaaS users often search for integrations first.)
 
-Endpoints
-/users
-
-GET
-
-POST
-
-PATCH
-
-DELETE
-
-Each endpoint contains:
-
-Description
-
-Parameters table
-
-Example request
-
-Example response
-
-Error codes
-
-Webhooks
-
-Setup
-
-Event types
-
-Retry logic
-
-SDKs
-
-JavaScript
-
-Python
-
-REST examples
-
-💡 IA Principle Used: Consistent structure across all endpoints for scanability.
-
-5. Integrations
-
-SaaS users often search for integrations first.
-
-Native Integrations
-
-Salesforce
-
-HubSpot
-
-Slack
+ a) Native Integrations
+ b) Salesforce Integration
+ c) HubSpot Integration
+ d) Slack Integration
+ e) Zapier
+ f) Custom Integrations
 
 Each integration page includes:
 
-Overview
+  - Overview
+  - Permissions required
+  - Setup steps
+  - Troubleshooting
 
-Setup steps
-
-Permissions required
-
-Troubleshooting
-
-Zapier
-Webhooks
-Custom Integrations
+g) How Webhooks are managed.
 
 💡 This is separated because integration intent differs from feature usage intent.
 
-6. Troubleshooting & Support
+### 6. Troubleshooting & Support (Problem-based organization.)
 
-Problem-based organization.
+ 
+ 1. Common Issues
+  - Login problems
+  - Data sync failures
+  - Missing reports
 
-Common Issues
+ 2. Error Messages
+  - Searchable error code index.
 
-Login problems
+ 3.  Performance Optimization
+  - Large dataset handling
+  - API best practices
 
-Data sync failures
+ 4. Contact Support
+  - SLA details
+  - Submit ticket
 
-Missing reports
 
-Error Messages
-
-Searchable error code index.
-
-Performance Optimization
-
-Large dataset handling
-
-API best practices
-
-Contact Support
-
-SLA details
-
-Submit ticket
-
-💡 Organized by user problems, not system components.
-
-7. Release Notes
+### 7. Release Notes
 
 Chronological and filterable.
 
-2026
+ - 2026
+   - February Release
+   - January Release
+ - 2025
 
-February Release
 
-January Release
+ - Each release includes:
+   - New features
+   - Improvements
+   - Bug fixes
+   - Deprecations
 
-2025
+### 8. Reference (Non-task-based material.)
 
-Archive
-
-Each release includes:
-
-New features
-
-Improvements
-
-Bug fixes
-
-Deprecations
-
-8. Reference
-
-Non-task-based material.
-
-Glossary
-Keyboard Shortcuts
-Limits & Quotas
-Data Retention Policy
-Legal & Compliance
+ a) Glossary
+ b) Keyboard Shortcuts
+ c) Limits & Quotas
+ d) Data Retention Policy
+ e) Legal & Compliance
