@@ -37,4 +37,14 @@
 - Screen displays "0" or is cleared.
 
 ### Steps:
-1) Tap any number (say 8) on the key pad.
+1) **Tap any number** (say 8)  
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-8.jpg" width="300"/>  
+
+2) **Tap "+" button** to add numbers  
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-add.jpg" width="300"/>   
+
+3) **Tap second number** (say 9)   
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-second-num.jpg" width="300"/>  
+
+4) **Tap the equal to button to view the final result.**
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap_equal.jpg" width="300"/>
