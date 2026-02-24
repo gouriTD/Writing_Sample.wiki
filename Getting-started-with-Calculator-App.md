@@ -2,8 +2,8 @@
 1. [What is a Calculator app?](#what-is-a-calculator-app)
 2. [How to start the Calculator app ?](#how-to-start-the-calculator-app-)
 3. [How to add numbers ?](#how-to-add-numbers-)
-4. [How to subtract numbers ?]()
-5. Troubleshooting.
+4. [How to subtract two numbers ?](#how-to-subtract-two-numbers-)
+5. [Troubleshooting](#)
 ---
 ## What is a Calculator app?
 
@@ -52,7 +52,7 @@
 5) **To add multiple numbers**, tap the numbers followed by "+" button and tap "=" button to see the final result.
 <img src="https://github.com/gouriTD/Writing_Sample/blob/main/multi-num-add.jpg" width="300"/>
 
-## How to subtract numbers ?
+## How to subtract two numbers ?
 ### Prerequisites:
 - Calculator app is open.
 - Screen displays "0" or is cleared.
@@ -66,3 +66,8 @@
 
 3) **Tap second number** (say 2) and **tap "=" button** to view the result.   
 <img src="https://github.com/gouriTD/Writing_Sample/blob/main/minus-result.jpg" width="300"/>  
+
+## Troubleshooting  
+### Issue incorrect number entered
+- **Tap the C (clear) button to clear the display area.**
+- **Re-enter numbers by tapping on them.**
