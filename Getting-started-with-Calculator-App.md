@@ -1,8 +1,8 @@
 ## Table of Contents
 1. [What is a Calculator app?](#what-is-a-calculator-app)
 2. [How to start the Calculator app ?](#how-to-start-the-calculator-app-)
-3. How to add numbers ?
-4. How to subtract numbers ?
+3. [How to add numbers ?](#how-to-add-numbers-)
+4. [How to subtract numbers ?]()
 5. Troubleshooting.
 ---
 ## What is a Calculator app?
@@ -46,5 +46,23 @@
 3) **Tap second number** (say 9)   
 <img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-second-num.jpg" width="300"/>  
 
-4) **Tap the equal to button to view the final result.**
+4) **Tap the equal-to("=") button** to view the final result.
 <img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap_equal.jpg" width="300"/>
+
+5) **To add multiple numbers**, tap the numbers followed by "+" button and tap "=" button to see the final result.
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/multi-num-add.jpg" width="300"/>
+
+## How to subtract numbers ?
+### Prerequisites:
+- Calculator app is open.
+- Screen displays "0" or is cleared.
+
+### Steps:
+1) **Tap any number** (say 8)  
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-8.jpg" width="300"/>  
+
+2) **Tap "-" button** to add numbers  
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-minus.jpg" width="300"/>   
+
+3) **Tap second number** (say 2) and **tap "=" button** to view the result.   
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-minus.jpg" width="300"/>  
