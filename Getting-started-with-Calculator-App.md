@@ -3,7 +3,8 @@
 2. [How to start the Calculator app ?](#how-to-start-the-calculator-app-)
 3. [How to add numbers ?](#how-to-add-numbers-)
 4. [How to subtract two numbers ?](#how-to-subtract-two-numbers-)
-5. [Troubleshooting](#troubleshooting)
+5. [How to switch to scientific mode ?](#how-to-switch-to-scientific-mode-)
+6. [Troubleshooting](#troubleshooting)
 ---
 ## What is a Calculator app?
 
@@ -66,6 +67,17 @@
 
 3) **Tap second number** (say 2) and **tap "=" button** to view the result.   
 <img src="https://github.com/gouriTD/Writing_Sample/blob/main/minus-result.jpg" width="300"/>  
+
+## How to switch to scientific mode ?
+### Prerequisites:
+- Calculator app is installed.  
+
+### Steps:
+1) Tap the scientific mode button.  
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-scientific-mode.jpg" width="300"/>
+
+### Result:
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/scientific-mode.jpg" width="300"/>
 
 ## Troubleshooting  
 ### Issue incorrect number entered
