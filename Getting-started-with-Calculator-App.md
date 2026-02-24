@@ -3,7 +3,7 @@
 2. [How to start the Calculator app ?](#how-to-start-the-calculator-app-)
 3. [How to add numbers ?](#how-to-add-numbers-)
 4. [How to subtract two numbers ?](#how-to-subtract-two-numbers-)
-5. [Troubleshooting](#)
+5. [Troubleshooting](#troubleshooting)
 ---
 ## What is a Calculator app?
 
@@ -69,5 +69,5 @@
 
 ## Troubleshooting  
 ### Issue incorrect number entered
-- **Tap the C (clear) button to clear the display area.**
-- **Re-enter numbers by tapping on them.**
+- Tap the C (clear) button to clear the display area.
+- Re-enter numbers by tapping on them.
