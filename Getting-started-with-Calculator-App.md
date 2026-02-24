@@ -1,6 +1,6 @@
 ## Table of Contents
-1. What is a Calculator app?
-2. How to start the Calculator app ?
+1. [What is a Calculator app?](#what-is-a-calculator-app)
+2. [How to start the Calculator app ?](#how-to-start-the-calculator-app-)
 3. How to add numbers ?
 4. How to subtract numbers ?
 5. Troubleshooting.
@@ -23,9 +23,18 @@
 - Equal to button (=)
 
  ## How to start the Calculator app ?
-### Prerequisites
-- Check that the calculator app is installed on your phone.
+### Prerequisites:
+- Check Calculator app is installed on your phone.
 
 ### Steps:
 1. Tap the Calculator app to open it.  
-![Calculator-app](https://github.com/gouriTD/Writing_Sample/blob/main/calc-app.jpg)
+
+![Calculator-app](https://github.com/gouriTD/Writing_Sample/blob/main/calc-app.jpg)  
+
+## How to add numbers ?
+### Prerequisites:
+- Calculator app is open.
+- Screen displays "0" or is cleared.
+
+### Steps:
+1) Tap any number (say 8) on the key pad.
