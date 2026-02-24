@@ -61,8 +61,8 @@
 1) **Tap any number** (say 8)  
 <img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-8.jpg" width="300"/>  
 
-2) **Tap "-" button** to add numbers  
+2) **Tap "-" button** to subtract numbers  
 <img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-minus.jpg" width="300"/>   
 
 3) **Tap second number** (say 2) and **tap "=" button** to view the result.   
-<img src="https://github.com/gouriTD/Writing_Sample/blob/main/tap-minus.jpg" width="300"/>  
+<img src="https://github.com/gouriTD/Writing_Sample/blob/main/minus-result.jpg" width="300"/>  
