@@ -29,8 +29,7 @@
 ### Steps:
 1. Tap the Calculator app to open it.  
 
-![Calculator-app](https://github.com/gouriTD/Writing_Sample/blob/main/calc-app.jpg)  
-<img src="https://github.com/gouriTD/Writing_Sample/blob/main/calc-app.jpg" height=500/>
+![Calculator-app](https://github.com/gouriTD/Writing_Sample/blob/main/calc-app.jpg)
 
 ## How to add numbers ?
 ### Prerequisites:
