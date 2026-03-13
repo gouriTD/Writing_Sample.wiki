@@ -43,7 +43,7 @@ Before you begin, ensure your system meets the following requirements:
 
 | Requirement | Minimum Version | How to Check |
 |---|---|---|
-| Node.js | v18.0.0 or later | `node --version` |
+| Node.js | v20.19+, 22.12+| `node --version` |
 | npm | v9.0.0 or later | `npm --version` |
 | Code editor | VS Code (recommended) | — |
 | Web browser | Chrome or Firefox | — |
@@ -154,13 +154,16 @@ export default App;
 
 ### 4.2 Save the file
 
-Press `Ctrl+S` (Windows/Linux) or `Cmd+S` (macOS) to save. Your browser should instantly update and display two greeting messages.
+Press `Ctrl+S` (Windows/Linux) or `Cmd+S` (macOS) to save. Your browser should instantly update and display the greeting messages.
 
 **Key concepts demonstrated above:**
 
 - **Component** — A JavaScript function that returns JSX and represents a piece of UI.
 - **JSX** — HTML-like syntax written inside JavaScript. React compiles it to standard JavaScript before it runs.
 - **Props** — Short for properties — a way to pass data from a parent component to a child component.
+
+### 4.3 The browser output
+
 
 ---
 
