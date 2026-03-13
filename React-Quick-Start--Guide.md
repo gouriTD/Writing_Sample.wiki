@@ -163,7 +163,7 @@ Press `Ctrl+S` (Windows/Linux) or `Cmd+S` (macOS) to save. Your browser should i
 - **Props** — Short for properties — a way to pass data from a parent component to a child component.
 
 ### 4.3 The browser output
-
+![sample-output](https://github.com/gouriTD/Writing_Sample/blob/main/smaple-output1.png)
 
 ---
 
