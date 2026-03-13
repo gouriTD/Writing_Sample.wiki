@@ -43,7 +43,7 @@ Before you begin, ensure your system meets the following requirements:
 
 | Requirement | Minimum Version | How to Check |
 |---|---|---|
-| Node.js | v20.19+, 22.12+| `node --version` |
+| Node.js | v20.19+, v22.12+| `node --version` |
 | npm | v9.0.0 or later | `npm --version` |
 | Code editor | VS Code (recommended) | — |
 | Web browser | Chrome or Firefox | — |
@@ -185,7 +185,7 @@ If you run into issues, refer to the table below for common problems and solutio
 
 | Problem | Solution |
 |---|---|
-| `npx: command not found` | Ensure Node.js v18+ is installed and your PATH is configured correctly. Restart your terminal and try again. |
+| `npx: command not found` | Ensure Node.js v20.19+, v22.12+ is installed and your PATH is configured correctly. Restart your terminal and try again. |
 | Port 5173 already in use | Vite will automatically try the next available port. Check the terminal output for the actual URL. |
 | Blank screen in browser | Open the browser console (F12). Look for JavaScript errors and check that `main.jsx` correctly imports `App`. |
 | Changes not reflected | Ensure you saved the file. If hot module replacement is not working, restart the dev server with `npm run dev`. |
