@@ -6,7 +6,7 @@
 5. Core components of an API
 6. Types of APIs
 7. API Architectural Styles
-8. Sample API
+8. Simple API Example
 9. Benefits of using API
 10. Conclusion
 
@@ -59,7 +59,7 @@ A weather application requests weather data for a selected city:
 | Component | Description |
 | --------- | ----------- | 
 | Endpoint | The URL where the API can be accessed. |
-| Method | Specifies the action the API should perform.  Common operation types are:  **GET** (used to retrieve data), **POST** (used to send data), **PUT/PATCH** (to update existing data), **DELETE** (to remove data). |
+| Method | Specifies the action the API should perform.  Common operation types are:  **GET** (used to retrieve data), **POST** (used to send data), **PUT/PATCH** (used to update existing data), **DELETE** (used to remove data). |
 | Headers | Provides extra information about the request or response, such as the data format or authentication details. |
 | Parameters | Input values sent with a request, used to provide additional details, such as a city name or user ID. |
 | Authentication | Verifies the identity of the user or application and ensures only authorized users have the access (for example, using an API key). |
@@ -89,6 +89,31 @@ A weather application requests weather data for a selected city:
 - Query language for APIs
 - Allows clients to request specific data
 - Reduces over-fetching and under-fetching
+
+## Simple API Example
+
+**Request:**
+``` http
+
+GET https://api.weather.com/v1/weather?city=Bangalore&units=metric&apiKey=your_api_key
+```
+
+**Response:**
+```JSON
+{
+  "city": "Bangalore",
+  "temperature": 28,
+  "unit": "Celsius",
+  "description": "Partly cloudy",
+  "humidity": 65,
+  "windSpeed": 12
+}
+```
+In this example:
+1. A client requests weather data for Bangalore using metric units and includes an API key for authentication. 
+2. The API receives and processes the request.
+3. It retrieves the relevant data from the server, and returns it in JSON format. 
+4. The application then uses this structured data to display weather information to the user.
 
 ## Benefits of using API  
 APIs provide several advantages in modern software development:
