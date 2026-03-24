@@ -3,10 +3,12 @@
 2. Why are APIs used?
 3. Real-world Example
 4. How API works?
-5. Sample API
+5. Core components of an API
 6. Types of APIs
-7. Benefits of using API
-8. Conclusion
+7. API Architectural Styles
+8. Sample API
+9. Benefits of using API
+10. Conclusion
 
 ## Introduction  
 An API (Application Programming Interface) enables communication between different software applications. It acts as an intermediary that defines how systems interact, allowing data to be exchanged efficiently and securely.
@@ -49,7 +51,19 @@ A weather application requests weather data for a selected city:
 3. The server processes the request and retrieves the required data.
 4. The API returns the response in JSON format.
 
-> **NOTE:** JSON (JavaScript Object Notation) is a standard format used for structuring API responses.
+> <mark>**NOTE:** JSON (JavaScript Object Notation) is a standard format used for structuring API responses.</mark>
+
+## Core components of an API  
+
+## Types of APIs 
+| Type         | Description              | Example                                     |
+| ------------ | ------------------------ | ------------------------------------------  |
+| **Web APIs** | Enables communication between web-based systems over HTTP/HTTPS network| *OpenWeather API, Google Maps API* |
+| **Library APIs** | Allows developers to use predefined functions, provided by programming libraries | *jQuery (JavaScript), Pandas (Python)* |
+| **Operating System APIs** | Enable applications to interact with system-level resources such as files or memory | *Windows API (Win32 API), POSIX API (Unix/Linux)* |
+| **Remote APIs** | Allows communication with external systems over a network | *REST APIs over the Web, SOAP Remote API* |
+
+## API Architectural Styles
 
 ## Benefits of using API  
 APIs provide several advantages in modern software development:
