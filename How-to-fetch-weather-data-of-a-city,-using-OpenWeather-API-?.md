@@ -40,6 +40,10 @@ https://api.weather.com/v1/weather?city=Bangalore&units=metric
 | apiKey | string | API key for authentication |
 
 ## Sample Request
+```http
+GET /weather?city=Bangalore&units=metric&apiKey=your_api_key
+```
+## Sample Response
 ```JSON
 {
   "city": "Bangalore",
