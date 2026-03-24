@@ -55,6 +55,16 @@ A weather application requests weather data for a selected city:
 
 ## Core components of an API  
 
+
+| Component | Description |
+| --------- | ----------- | 
+| Endpoint | The URL where the API can be accessed. |
+| Method | Specifies the action the API should perform.  Common operation types are:  **GET** (used to retrieve data), **POST** (used to send data), **PUT/PATCH** (to update existing data), **DELETE** (to remove data). |
+| Headers | Provides extra information about the request or response, such as the data format or authentication details. |
+| Parameters | Input values sent with a request, used to provide additional details, such as a city name or user ID. |
+| Authentication | Verifies the identity of the user or application and ensures only authorized users have the access (for example, using an API key). |
+
+
 ## Types of APIs 
 | Type         | Description              | Example                                     |
 | ------------ | ------------------------ | ------------------------------------------  |
@@ -64,6 +74,21 @@ A weather application requests weather data for a selected city:
 | **Remote APIs** | Allows communication with external systems over a network | *REST APIs over the Web, SOAP Remote API* |
 
 ## API Architectural Styles
+
+### REST (Representational State Transfer)
+- Uses standard HTTP methods
+- Lightweight and widely adopted
+- Typically returns JSON data
+
+### SOAP (Simple Object Access Protocol)
+- Protocol-based and highly structured
+- Common in enterprise environments
+- Strong emphasis on security and reliability
+
+### GraphQL
+- Query language for APIs
+- Allows clients to request specific data
+- Reduces over-fetching and under-fetching
 
 ## Benefits of using API  
 APIs provide several advantages in modern software development:
