@@ -1,14 +1,14 @@
 # Table of content
-1. Introduction
-2. Why are APIs used?
-3. Real-world Example
-4. How API works?
-5. Core components of an API
-6. Types of APIs
-7. API Architectural Styles
-8. Simple API Example
-9. Benefits of using API
-10. Conclusion
+1. [Introduction](#introduction)
+2. [Why are APIs used?](#why-are-apis-used)
+3. [Real-world Example](#real-world-example)
+4. [How API works?](#how-api-works)
+5. [Core components of an API](#core-components-of-an-api)
+6. [Types of APIs](#types-of-apis)
+7. [API Architectural Styles](#api-architectural-styles)
+8. [Simple API Example](#simple-api-example)
+9. [Benefits of using API](#benefits-of-using-api)
+10. [Conclusion](#conclusion)
 
 ## Introduction  
 An API (Application Programming Interface) enables communication between different software applications. It acts as an intermediary that defines how systems interact, allowing data to be exchanged efficiently and securely.
