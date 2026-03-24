@@ -32,6 +32,23 @@ Consider a weather application on a mobile device:
 In this example the weather application does not store the real-time weather data locally. It uses a weather API to request data from an external server and present it to the user.  
 
 ## How API works?
+![api-image](https://github.com/gouriTD/Writing_Sample/blob/main/api-img.png)  
+
+### APIs operate on a request–response model:
+
+- A client application sends a request to an API endpoint.
+- The API processes the request, often interacting with a server or database.
+- The server performs the required operation.
+- The API returns a structured response to the client.  
+
+### Example  
+A weather application requests weather data for a selected city:
+
+- The application sends a request to `/weather`(API endpoint).
+- The weather server would process the request.
+- The API retrieves the corresponding data.
+- The response is returned in JSON format (*Javascript Object Notation: standard response format*).
+
 
 
 
