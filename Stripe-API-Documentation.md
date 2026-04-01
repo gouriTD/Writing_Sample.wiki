@@ -3,7 +3,7 @@
 The Stripe API is a collection of RESTful APIs, that enables developers to integrate online payment and financial services into their applications.
 
 ## How it works ?
-All API requests are made over `HTTPS ` protocol to the **base url**. 
+All API requests are made over `HTTPS` protocol to the **base url**. 
 ```
 https://api.stripe.com/
 ```
