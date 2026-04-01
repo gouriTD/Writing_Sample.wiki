@@ -3,11 +3,11 @@
 The OpenWeather API is a set of web-based services that provides real time and historical weather data for locations around the world. Developers use them to integrate weather information into websites, mobile apps, and other software.   
 
 ### Key features of OpenWeather Api include:
-- Providing current weather data: Temperature, humidity, wind speed, etc.
-- Providing weather forecasts: Hourly and daily weather predictions.
-- Providing historical data: Past weather records for analysis.
-- Providing geolocation support: Search by city name, coordinates, or ZIP code.
-- Providing responses in multiple formats: JSON, XML, and others.
+- Provides current weather data: Temperature, humidity, wind speed, etc.
+- Provides weather forecasts: Hourly and daily weather predictions.
+- Provides historical data: Past weather records for analysis.
+- Provides geolocation support: Search by city name, coordinates, or ZIP code.
+- Provides responses in multiple formats: JSON, XML, and others.
 ### How it works:
 
 A client application:
