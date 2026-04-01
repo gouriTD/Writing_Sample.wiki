@@ -108,12 +108,12 @@ GET https://api.openweathermap.org/data/2.5/weather?lat=12.9716&lon=77.5946&appi
 | weather | object | weather description of the place|
 | base | string | station |
 | main | object | detailed weather information |
-| visibility | number | visibility of place in % |
+| visibility | number | visibility of the place in % |
 | wind | object | windspeed, gust value, angle in % |
 | clouds | string | clouds presence |
 | dt | number | current timestamp of the place |
-| sys | object | sunset, sunrise information of place |
-| timezone | number | timezone of place |
+| sys | object | sunset, sunrise information of the place |
+| timezone | number | timezone of the place |
 | id | number | place id |
 | name | string | name of the place |
 | cod | number | response status code |
@@ -163,4 +163,4 @@ All error responses follow the structure below:
 ```
 
 ### Explanation
-In this example, the client application sends a GET request to the /weather endpoint with query parameters such as city and units, along with apiKey for authentication. The API processes the request, retrieves weather data from the server, and returns a structured JSON response. The application then uses this data to display weather information to the user.
+In this example, the client application sends a GET request to the /weather endpoint with query parameters such as latitude and longitude values, along with apiKey for authentication. The API processes the request, retrieves weather data from the server, and returns a structured JSON response. The application then uses this data to display weather information to the user.
