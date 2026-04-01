@@ -18,51 +18,123 @@ A client application:
 ## How the fetch Weather API works ?
 This API is used to fetch real time weather data of a location.
 
-## Endpoint
+### Authentication
+
+The OpenWeather API requires a valid API key in every request. You can get your API key by signing up on [OpenWeather](https://openweathermap.org/), once registered, it’s available in the *‘My API Keys’* section of your profile.
+
+The API key ensures:
+- you are a verified user.
+- determines what services/data you can access.
+- enforces rate limit and quotas.
+
+### Endpoint
 ```http
 GET /weather
 ```
 
-## Base URL
+### Base URL
 ```http
-https://api.weather.com/v1
+https://api.openweathermap.org/data/2.5
 ```
-## Full Request URL
+### Full Request URL
 ```http
-https://api.weather.com/v1/weather?city=Bangalore&units=metric
+https://api.openweathermap.org/data/2.5/weather?lat=12.9716&lon=77.5946&appid=your_api_key
 ```
 
-## Request Parameters
+### Request Parameters
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
-| city | string | Name of the city |
-| units | string | Unit system (metric or imperial) |
+| lat | number | Latitude of preferred location |
+| lon | number | Longitude of preferred location |
 | apiKey | string | API key for authentication |
 
-## Sample Request
+### Sample Request
 ```http
-GET /weather?city=Bangalore&units=metric&apiKey=your_api_key
+GET https://api.openweathermap.org/data/2.5/weather?lat=12.9716&lon=77.5946&appid=your_api_key
 ```
-## Sample Response
+### Sample Response
 ```JSON
 {
-  "city": "Bangalore",
-  "temperature": 28,
-  "unit": "Celsius",
-  "description": "Partly cloudy",
-  "humidity": 65,
-  "windSpeed": 12
+    "coord": {
+        "lon": 77.59,
+        "lat": 12.97
+    },
+    "weather": [
+        {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 304.31,
+        "feels_like": 303.72,
+        "temp_min": 303.1,
+        "temp_max": 305.15,
+        "pressure": 1010,
+        "humidity": 36,
+        "sea_level": 1010,
+        "grnd_level": 914
+    },
+    "visibility": 6000,
+    "wind": {
+        "speed": 6.71,
+        "deg": 128,
+        "gust": 19.22
+    },
+    "clouds": {
+        "all": 1
+    },
+    "dt": 1775025557,
+    "sys": {
+        "type": 2,
+        "id": 2017753,
+        "country": "IN",
+        "sunrise": 1775004357,
+        "sunset": 1775048458
+    },
+    "timezone": 19800,
+    "id": 1277333,
+    "name": "Bengaluru",
+    "cod": 200
 }
 ```
-##  Response Field Description
+###  Response Field Description
 | Field | Type | Description |
 | --- | --- | --- |
-| city | string | Name of the city |
-| temperature | number | Current temperature |
-| unit | string | Temperature unit |
-| description | string | Weather condition summary |
-| humidity | number | Humidity percentage |
-| windSpeed | number | Speed of the wind (km/hr or m/hr)|
+| coord | object | longitude and latitude values of a place |
+| weather | object | weather description of the place|
+| base | string | station |
+| main | object | detailed weather information |
+| visibility | number | visibility of place in % |
+| wind | object | windspeed, gust value, angle in % |
+| clouds | string | clouds presence |
+| dt | number | current timestamp of the place |
+| sys | object | sunset, sunrise information of place |
+| timezone | number | timezone of place |
+| id | number | place id |
+| name | string | name of the place |
+| cod | number | response status code |
 
-## Explanation
+
+### Response Code.
+- **200** - Successful response from server.
+- **400** - Bad Request (`lat` or `lon` values not provided)
+```JSON
+{
+    "cod": "400",
+    "message": "Nothing to geocode"
+}
+```
+- **401** - Unauthorised (in case of invalid API key)
+```JSON
+{
+    "cod": 401,
+    "message": "Invalid API key. Please see https://openweathermap.org/faq#error401 for more info."
+}
+```
+
+### Explanation
 In this example, the client application sends a GET request to the /weather endpoint with query parameters such as city and units, along with apiKey for authentication. The API processes the request, retrieves weather data from the server, and returns a structured JSON response. The application then uses this data to display weather information to the user.
