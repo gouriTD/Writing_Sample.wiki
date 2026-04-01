@@ -1,3 +1,4 @@
+> Note: This is a sample Stripe API documentation created to demonstrate how to structure and organize documentation for APIs.
 ## Introduction
 
 The Stripe API is a collection of RESTful APIs, that enables developers to integrate online payment and financial services into their applications.
