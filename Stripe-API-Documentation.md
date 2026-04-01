@@ -7,7 +7,7 @@ All API requests are made over `HTTPS` protocol to the **base url**.
 ```
 https://api.stripe.com/
 ```
-Requests are authenticated using the API key. After authentication, the Strip server processes the request and returns a JSPON response with an appropriate `HTTP` status code.
+Requests are authenticated using the API key. After authentication, the Strip server processes the request and returns a JSON response with an appropriate `HTTP` status code.
 
 Stripe APIs use standard HTTP methods such as:
 
