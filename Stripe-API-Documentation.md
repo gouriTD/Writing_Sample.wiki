@@ -38,6 +38,15 @@ The Stripe API supports the following functionalities:
 - Create, update, retrieve, delete, and list Coupons
 
 ### Balance
+#### Overview
+#### Endpoint
+#### sample request
+#### Request parameters
+#### sample response
+#### Response parameters
+#### Response code
+##### Success status code
+##### Error codes
 
 ### Coupons 
 
