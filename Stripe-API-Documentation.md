@@ -9,11 +9,11 @@ https://api.stripe.com/
 ```
 Requests are authenticated using the API key. After authentication, the Strip server processes the request and returns a JSON response with an appropriate `HTTP` status code.
 
-Stripe APIs use standard HTTP methods such as:
+Stripe APIs use standard HTTP methods such as:  
 
-GET – to retrieve resources
-POST – to create resources
-DELETE – to remove resources
+- GET – to retrieve resources
+- POST – to create resources
+- DELETE – to remove resources
 
 > <mark>NOTE : Requests must provide an API key otherwise they would be rejected. </mark>
 
@@ -24,7 +24,7 @@ Follow the below steps for authentication:
 3) Navigate to Developer>API keys
 4) Copy the `Secret key` from the 'Standard keys' section.
 
-All API requests must include the `Secret Key` in the Authorization header using Bearer token authentication.
+All API requests must include the `Secret key` in the Authorization header using Bearer token authentication.
 
 ### Example
 ``` https
