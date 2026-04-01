@@ -1,0 +1,2 @@
+[Documentation of JSONPlaceholder Posts API in Swagger](https://app.swaggerhub.com/apis/student-181/SamplePostApi/1.0.0) .  
+If Unable to view, view documentation [here](https://app.swaggerhub.com/apis-docs/student-181/SamplePostApi/1.0.0?view=uiDocs) 
