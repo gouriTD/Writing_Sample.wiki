@@ -120,19 +120,45 @@ GET https://api.openweathermap.org/data/2.5/weather?lat=12.9716&lon=77.5946&appi
 
 
 ### Response Code.
-- **200** - Successful response from server.
-- **400** - Bad Request (`lat` or `lon` values not provided)
+- **200** - Request successful.
+
+### Error Response Format
+
+All error responses follow the structure below:
 ```JSON
 {
-    "cod": "400",
+    "cod": number,
+    "message": string
+}
+```
+
+### Error Codes
+- **400** - Bad Request (missing or invalid `lat` or `lon` values)
+```JSON
+{
+    "cod": 400,
     "message": "Nothing to geocode"
 }
 ```
-- **401** - Unauthorised (in case of invalid API key)
+- **401** - Unauthorized (invalid API key)
 ```JSON
 {
     "cod": 401,
     "message": "Invalid API key. Please see https://openweathermap.org/faq#error401 for more info."
+}
+```
+- **404** – Not Found
+```JSON
+{
+    "cod": 404,
+    "message": "Requested resource not found"
+}
+```
+- **500** – Internal Server Error
+```JSON
+{
+    "cod": 500,
+    "message": "An unexpected error occurred on the server"
 }
 ```
 
