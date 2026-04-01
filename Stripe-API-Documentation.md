@@ -32,10 +32,10 @@ Authorization: Bearer sk_test_key*********
 ```
 ## Functionalities
 The Stripe API supports the following functionalities:
-- Creates, updates, retrieves, deletes, creates link for an Account.
-- Creates, lists and updates Application Fee Refunds.
-- Retrieves balance for an account.
-- Creates, deletes, retrieves, updates and lists all coupons.
+- Create, update, retrieve, delete, and generate account links for Accounts
+- Create, list, and update Application Fee Refunds
+- Retrieve the account balance
+- Create, update, retrieve, delete, and list Coupons
 
 ### Balance
 
