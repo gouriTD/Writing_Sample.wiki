@@ -1,6 +1,32 @@
 ## Introduction
 
-The Stripe API is a collection of APIs, that allows online payment and financial services to be integrated in client applications.
+The Stripe API is a collection of RESTful APIs, that enables developers to integrate online payment and financial services into their applications.
 
-The set of APIs is supported for both mobile and web apps.
+## How it works ?
+All API requests are made over `HTTPS ` protocol to the **base url**. 
+```
+https://api.stripe.com/
+```
+Requests are authenticated using the API key. After authentication, the Strip server processes the request and returns a JSPON response with an appropriate `HTTP` status code.
 
+Stripe APIs use standard HTTP methods such as:
+
+GET – to retrieve resources
+POST – to create resources
+DELETE – to remove resources
+
+> <mark>NOTE : Requests must provide an API key otherwise they would be rejected. </mark>
+
+## Authentication
+Follow the below steps for authentication:
+1) Create an account on [https://dashboard.stripe.com](https://dashboard.stripe.com/)
+2) On successful registration search for "API keys" in the search bar.
+3) Navigate to Developer>API keys
+4) Copy the `Secret key` from the 'Standard keys' section.
+
+All API requests must include the `Secret Key` in the Authorization header using Bearer token authentication.
+
+### Example
+``` https
+Authorization: Bearer sk_test_key*********
+```
