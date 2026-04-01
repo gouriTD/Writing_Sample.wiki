@@ -30,3 +30,14 @@ All API requests must include the `Secret key` in the Authorization header using
 ``` https
 Authorization: Bearer sk_test_key*********
 ```
+## Functionalities
+The Stripe API supports the following functionalities:
+- Creates, updates, retrieves, deletes, creates link for an Account.
+- Creates, lists and updates Application Fee Refunds.
+- Retrieves balance for an account.
+- Creates, deletes, retrieves, updates and lists all coupons.
+
+### Balance
+
+### Coupons 
+
