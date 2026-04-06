@@ -1,7 +1,7 @@
 > Note: This is a sample Stripe API documentation created to demonstrate how to structure and organize documentation for APIs.
 # Table Of Content
 1. [Introduction](#introduction)
-2. [How it works?](#how-it-works)
+2. [How It Works?](#how-it-works)
 3. [Authentication](#authentication)
 4. [Functionalities](#functionalities)  
    4.1 [Balance](#balance)  
@@ -10,12 +10,12 @@
 
 The Stripe API is a collection of RESTful APIs, that enables developers to integrate online payment and financial services into their applications.
 
-## How it works?
+## How It Works?
 All API requests are made over `HTTPS` protocol to the **base url**. 
 ```
 https://api.stripe.com/
 ```
-Requests are authenticated using the API key. After authentication, the Strip server processes the request and returns a JSON response with an appropriate `HTTP` status code.
+Requests are authenticated using the API key. After authentication, the Stripe server processes the request and returns a JSON response with an appropriate `HTTP` status code.
 
 Stripe APIs use standard HTTP methods such as:  
 
@@ -36,7 +36,7 @@ All API requests must include the `Secret key` in the Authorization header using
 
 ### Example
 ``` https
-Authorization: Bearer sk_test_key*********
+Authorization: Bearer sk_*********
 ```
 ## Functionalities
 The Stripe API supports the following functionalities:
@@ -124,7 +124,7 @@ curl --location 'https://api.stripe.com//v1/balance' \
 **200** : Request received and processed successfully.
 ##### Error codes
 
-**401** : No/invalide API Key provided.  
+**401** : No/invalid API Key provided.  
 **500** : Server error.
 
 ### Coupons 
@@ -165,7 +165,7 @@ expand[1] | string  | Specifies which fields in the response should be expanded
 ```curl
 curl --location 'https://api.stripe.com//v1/coupons' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
---header 'Authorization: Bearer sk_test_***********'
+--header 'Authorization: Bearer sk_***********'
 ```
 ##### Sample response
 ```JSON
@@ -226,7 +226,7 @@ redeem_by | unix_time | The timestamp after which the coupon can no longer be re
 ```curl
 curl --location --request POST 'https://api.stripe.com//v1/coupons' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
---header 'Authorization: Bearer sk_test_*******************'
+--header 'Authorization: Bearer sk_*******************'
 ```
 ##### Sample response
 ```JSON
@@ -296,13 +296,13 @@ couponID | string | coupon's ID | mandatory |
 - Retrieve coupon
 curl --location 'https://api.stripe.com//v1/coupons/<string>' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
---header 'Authorization: Bearer sk_test_**********'
+--header 'Authorization: Bearer sk_**********'
 
 
 - Delete coupon
 curl --location --request DELETE 'https://api.stripe.com//v1/coupons/<string>' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
---header 'Authorization: Bearer sk_test_***********'
+--header 'Authorization: Bearer sk_***********'
 ```
 ##### Sample response
 ```JSON
@@ -347,7 +347,7 @@ name | string | The name of the coupon.
 ```curl
 curl --location --request POST 'https://api.stripe.com//v1/coupons/<string>' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
---header 'Authorization: Bearer sk_test_***************'
+--header 'Authorization: Bearer sk_***************'
 ```
 ##### Sample response
 ```JSON
