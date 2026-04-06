@@ -309,15 +309,50 @@ curl --location --request DELETE 'https://api.stripe.com//v1/coupons/<string>' \
 **200** : Request received and processed successfully.
 
 ###### Error codes
-**404** : Coupon ID missing.
+**404** : Coupon ID missing.  
 **500** : Server error. 
 
 #### Update a coupon by its ID
+This API updates the details of a coupon specified by its `couponId`.
 
 ##### End point
+```https
+POST /v1/coupons/:coupon
+```
 ##### Sample request
+```https
+POST https://api.stripe.com/v1/coupons/:couponID
+```
 ##### Request parameter
+###### Path param
+Param | Type | Description | required |
+----- | ---- | ----------- | -------- |
+couponID | string | coupon's ID | mandatory |
+
+###### Body
+Parameter | Type | Description
+-- | -- | --
+expand[0] | string | Specifies a response field to expand for additional details.
+expand[1] | string | Specifies another response field to expand in the response.
+name | string | The name of the coupon.
+
 ##### Example code
+```curl
+curl --location --request POST 'https://api.stripe.com//v1/coupons/<string>' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: Bearer sk_test_***************'
+```
 ##### Sample response
-##### Response parameter
+```JSON
+{
+   "code": "success",
+   "message": "request successful"  
+}
+```
 ##### Response code
+###### Success status code
+**200** : Request received and processed successfully.
+
+###### Error codes
+**404** : Coupon ID missing.  
+**500** : Server error. 
