@@ -1,9 +1,16 @@
 > Note: This is a sample Stripe API documentation created to demonstrate how to structure and organize documentation for APIs.
+# Table Of Content
+1. [Introduction]()
+2. [How it works?]()
+3. [Authentication]()
+4. [Functionalities]()
+   4.1 [Balance]()
+   4.2 [Coupon]()
 ## Introduction
 
 The Stripe API is a collection of RESTful APIs, that enables developers to integrate online payment and financial services into their applications.
 
-## How it works ?
+## How it works?
 All API requests are made over `HTTPS` protocol to the **base url**. 
 ```
 https://api.stripe.com/
