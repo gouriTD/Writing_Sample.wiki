@@ -179,10 +179,10 @@ has_more | boolean | Indicates if there are more objects available after this pa
 url | string | The URL of the API endpoint used to retrieve this list.
 
 ##### Response code
-###### Success code
+###### Success status code
 **200** : Request successfully received and processed.
 
-###### Error code
+###### Error codes
 **401** : Unauthorized due to invalid / no API Key provided.  
 **500** : Server error.
 
@@ -258,7 +258,7 @@ applies_to.products | array | List of product IDs the coupon applies to.
 expand | array | List of response fields that can be expanded.
 
 ##### Response code
-###### Success code
+###### Success status code
 **200** : Request successfully received and processed.
 
 ###### Error code
@@ -305,7 +305,7 @@ curl --location --request DELETE 'https://api.stripe.com//v1/coupons/<string>' \
 }
 ```
 ##### Response code
-###### Success response
+###### Success status code
 **200** : Request received and processed successfully.
 
 ###### Error codes
