@@ -45,7 +45,7 @@ This API retrieves the user's current balance. The response contains only data p
 #### Endpoint  
 /v1/balance
 
-#### sample request
+#### Sample request
 `GET https://api.stripe.com/v1/balance`
 
 #### Request parameters
@@ -62,7 +62,7 @@ curl --location 'https://api.stripe.com//v1/balance' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
 --header 'Authorization: [[Authorization-masked-secret]]'
 ```
-#### sample response
+#### Sample response
 
 ```JSON
 {
@@ -105,8 +105,8 @@ curl --location 'https://api.stripe.com//v1/balance' \
 #### Response parameters
 | field | type | description |
 | ------ | ---- | ----------- |
-| object | string | type of data response holds, eg: balance |
-| available | array | the current available balance, currency type of the account |
+| object | string | response type, eg: balance |
+| available | array | the current available balance, currency type and source |
 | livemode | boolean | active or inactive |
 | refund_and_dispute_prefunding | object | additional information related to any refunds pending with the account | 
 
@@ -115,7 +115,7 @@ curl --location 'https://api.stripe.com//v1/balance' \
 **200** : Request received and processed successfully.
 ##### Error codes
 
-**401** : No/invalide API Key provided.
+**401** : No/invalide API Key provided.  
 **500** : Server error.
 
 ### Coupons 
