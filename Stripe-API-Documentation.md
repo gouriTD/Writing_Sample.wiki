@@ -187,15 +187,83 @@ url | string | The URL of the API endpoint used to retrieve this list.
 **500** : Server error.
 
 #### Create a coupon
-Creates a new coupon and returns the unique `couponId` if the operation is successful.”
+Creates a new coupon and returns the unique `couponId` if the operation is successful.
 
 ##### End point
+```https
+POST /v1/coupons
+```
 ##### Sample request
+```https
+POST https://api.stripe.com/v1/coupons
+```
 ##### Request parameter
+**Request body**
+Parameter | Type | Description
+-- | -- | --
+amount_off | integer  | The fixed amount to discount, in the smallest currency unit (e.g., cents).
+applies_to[products][0] | string | The first product ID that the coupon applies to.
+applies_to[products][1] | string  | The second product ID that the coupon applies to.
+currency | string  | The currency code (e.g., "USD") for the amount_off.
+duration | string  | Specifies how long the coupon is valid (e.g., "once", "repeating", "forever").
+duration_in_months |  integer | Number of months the coupon applies if duration is "repeating".
+expand[0] | string | Field in the response to expand for additional details.
+expand[1] | string | Another field in the response to expand.
+id | string | The unique identifier for the coupon.
+max_redemptions | integer  | Maximum number of times the coupon can be redeemed.
+name | string | The name of the coupon.
+percent_off | number | The percentage discount applied by the coupon.
+redeem_by | unix_time | The timestamp after which the coupon can no longer be redeemed.
+
 ##### Example code
+```curl
+curl --location --request POST 'https://api.stripe.com//v1/coupons' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: Bearer sk_test_*******************'
+```
 ##### Sample response
+```JSON
+{
+  "id": "coup_12345",
+  "object": "coupon",
+  "amount_off": 500, 
+  "currency": "USD",
+  "percent_off": 20,
+  "duration": "repeating",
+  "duration_in_months": 3,
+  "max_redemptions": 100,
+  "redeem_by": 1735689600,
+  "name": "Spring Sale",
+  "applies_to": {
+    "products": ["prod_001", "prod_002"]
+  },
+  "expand": ["customer", "promotion"]
+}
+```
 ##### Response parameter
+
+Parameter | Type | Description
+-- | -- | --
+id | string | Unique identifier for the coupon.
+object | string | Type of object; in this case, "coupon".
+amount_off | integer | Flat discount amount in the smallest currency unit (e.g., cents).
+currency | string | Currency code for amount_off (e.g., "USD").
+percent_off | number | Percentage discount applied by the coupon.
+duration | string | Duration type: "once", "repeating", or "forever".
+duration_in_months | integer | Number of months the coupon applies if duration is "repeating".
+max_redemptions | integer | Maximum number of times the coupon can be redeemed.
+redeem_by | unix-time | Timestamp after which the coupon can no longer be redeemed.
+name | string | Human-readable name of the coupon.
+applies_to.products | array | List of product IDs the coupon applies to.
+expand | array | List of response fields that can be expanded.
+
 ##### Response code
+###### Success code
+**200** : Request successfully received and processed.
+
+###### Error code
+**400** : Bad request.  
+**500** : Server error.
 
 #### Retrieve, delete a coupon by its ID
 
