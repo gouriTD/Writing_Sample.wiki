@@ -1,1 +1,1 @@
-Use the link to view documentation with DITA xml: [DITA samples] (https://github.com/gouriTD/DITA_XML_Docs/tree/main/DitaSamples)
+Use the link to view documentation with DITA xml: <a href="https://github.com/gouriTD/DITA_XML_Docs/tree/main/DitaSamples" target="_blank" rel="noopener noreferrer">DITA samples</a>
