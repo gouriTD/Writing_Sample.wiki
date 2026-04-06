@@ -43,7 +43,7 @@ The Stripe API supports the following functionalities:
 This API retrieves the user's current balance. The response contains only data permitted by the provided API key.
 
 #### Endpoint  
-/v1/balance
+GET /v1/balance
 
 #### Sample request
 `GET https://api.stripe.com/v1/balance`
@@ -51,7 +51,7 @@ This API retrieves the user's current balance. The response contains only data p
 #### Request parameters
 ##### Query Params  
 
-| parameter | type | description | required |
+| Parameter | Type | Description | Required |
 | --------- | ---- | ----------- | -------- |
 | expand[0] | string | Specifies which fields in the response should be expanded | optional |
 | expand[1] | string | Specifies which fields in the response should be expanded | optional |
@@ -103,7 +103,7 @@ curl --location 'https://api.stripe.com//v1/balance' \
 }
 ```
 #### Response parameters
-| field | type | description |
+| Field | Type | Description |
 | ------ | ---- | ----------- |
 | object | string | response type, eg: balance |
 | available | array | the current available balance, currency type and source |
@@ -119,5 +119,78 @@ curl --location 'https://api.stripe.com//v1/balance' \
 **500** : Server error.
 
 ### Coupons 
+This API collection enables users to:  
+- List all available coupons
+- Create a coupon
+- Retrieve a coupon by its ID
+- Update a coupon by its ID
+- Delete a coupon by its ID
 
-This is a collection of APIs giving 
+#### List all available coupons
+
+This API lists available coupons to the user.
+
+##### End point
+```https
+GET v1/coupons 
+```
+##### Sample request
+```https
+GET https://api.stripe.com/v1/coupons
+```
+##### Request parameter
+
+Parameter | Type | Description
+-- | -- | --
+created[gt] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options.
+created[gte] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options.
+created[lt] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options.
+created[lte] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options.
+ending_before | string  | A cursor for pagination. Use the object ID to fetch the previous page of results.
+starting_after | string  | A cursor for pagination. Use the object ID to fetch the next page of results.
+limit |  integer | Limit the number of objects returned. Range: 1–100, default: 10.
+expand[0] | string | Specifies which fields in the response should be expanded.
+expand[1] | string  | Specifies which fields in the response should be expanded.
+
+</body></html>
+##### Example code
+```curl
+curl --location 'https://api.stripe.com//v1/coupons' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: Bearer sk_test_***********'
+```
+##### Sample response
+##### Response parameter
+##### Response code
+
+#### Create a coupon
+
+This API creates a coupon.
+
+##### End point
+##### Sample request
+##### Request parameter
+##### Example code
+##### Sample response
+##### Response parameter
+##### Response code
+
+#### Retrieve, delete a coupon by its ID
+
+##### End point
+##### Sample request
+##### Request parameter
+##### Example code
+##### Sample response
+##### Response parameter
+##### Response code
+
+#### Update a coupon by its ID
+
+##### End point
+##### Sample request
+##### Request parameter
+##### Example code
+##### Sample response
+##### Response parameter
+##### Response code
