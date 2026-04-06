@@ -67,7 +67,7 @@ GET /v1/balance
 
 #### Example code  
 ``` curl
-curl --location 'https://api.stripe.com//v1/balance' \
+curl --location 'https://api.stripe.com/v1/balance' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
 --header 'Authorization: [[Authorization-masked-secret]]'
 ```
@@ -163,7 +163,7 @@ expand[1] | string  | Specifies which fields in the response should be expanded
 
 ##### Example code
 ```curl
-curl --location 'https://api.stripe.com//v1/coupons' \
+curl --location 'https://api.stripe.com/v1/coupons' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
 --header 'Authorization: Bearer sk_***********'
 ```
@@ -224,7 +224,7 @@ redeem_by | unix_time | The timestamp after which the coupon can no longer be re
 
 ##### Example code
 ```curl
-curl --location --request POST 'https://api.stripe.com//v1/coupons' \
+curl --location --request POST 'https://api.stripe.com/v1/coupons' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
 --header 'Authorization: Bearer sk_*******************'
 ```
@@ -294,7 +294,7 @@ couponID | string | coupon's ID | mandatory |
 ##### Example code
 ```curl
 - Retrieve coupon
-curl --location 'https://api.stripe.com//v1/coupons/<string>' \
+curl --location 'https://api.stripe.com/v1/coupons/<string>' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
 --header 'Authorization: Bearer sk_**********'
 
@@ -345,7 +345,7 @@ name | string | The name of the coupon.
 
 ##### Example code
 ```curl
-curl --location --request POST 'https://api.stripe.com//v1/coupons/<string>' \
+curl --location --request POST 'https://api.stripe.com/v1/coupons/<string>' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
 --header 'Authorization: Bearer sk_***************'
 ```
