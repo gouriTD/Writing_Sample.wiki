@@ -266,14 +266,51 @@ expand | array | List of response fields that can be expanded.
 **500** : Server error.
 
 #### Retrieve, delete a coupon by its ID
+These API endpoints retrieves and deletes coupon by their ID.
 
 ##### End point
+```https
+GET /v1/coupons/:couponID - retrieves coupon
+DELETE /v1/coupons/:couponID - deletes coupon
+```
 ##### Sample request
+```https
+GET https://api.stripe.com/v1/coupons/:couponID 
+DELETE https://api.stripe.com/v1/coupons/:couponID
+```
 ##### Request parameter
+###### Path params
+Param | Type | Description | required |
+----- | ---- | ----------- | -------- |
+couponID | string | coupon's ID | mandatory |
+
 ##### Example code
+```curl
+- Retrieve coupon
+curl --location 'https://api.stripe.com//v1/coupons/<string>' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: Bearer sk_test_**********'
+
+
+- Delete coupon
+curl --location --request DELETE 'https://api.stripe.com//v1/coupons/<string>' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: Bearer sk_test_***********'
+```
 ##### Sample response
-##### Response parameter
+```JSON
+{
+   "code": "success",
+   "message": "request successful"  
+}
+```
 ##### Response code
+###### Success response
+**200** : Request received and processed successfully.
+
+###### Error codes
+**404** : Coupon ID missing.
+**500** : Server error. 
 
 #### Update a coupon by its ID
 
