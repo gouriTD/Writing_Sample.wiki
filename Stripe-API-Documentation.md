@@ -43,7 +43,9 @@ The Stripe API supports the following functionalities:
 This API retrieves the user's current balance. The response contains only data permitted by the provided API key.
 
 #### Endpoint  
+```https
 GET /v1/balance
+```
 
 #### Sample request
 `GET https://api.stripe.com/v1/balance`
@@ -139,7 +141,7 @@ GET v1/coupons
 GET https://api.stripe.com/v1/coupons
 ```
 ##### Request parameter
-
+###### Query params
 Parameter | Type | Description
 -- | -- | --
 created[gt] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options.
@@ -152,7 +154,6 @@ limit |  integer | Limit the number of objects returned. Range: 1–100, defaul
 expand[0] | string | Specifies which fields in the response should be expanded.
 expand[1] | string  | Specifies which fields in the response should be expanded.
 
-</body></html>
 ##### Example code
 ```curl
 curl --location 'https://api.stripe.com//v1/coupons' \
@@ -160,8 +161,30 @@ curl --location 'https://api.stripe.com//v1/coupons' \
 --header 'Authorization: Bearer sk_test_***********'
 ```
 ##### Sample response
+```JSON
+{
+    "object": "list",
+    "data": [],
+    "has_more": false,
+    "url": "/v1/coupons"
+}
+```
 ##### Response parameter
+
+Parameter | Type | Description
+-- | -- | --
+object | string | The type of the returned object. In this case, "list" indicates a list of objects.
+data | array | An array containing the returned coupon objects. Empty if no coupons are found.
+has_more | boolean | Indicates if there are more objects available after this page. true means more pages exist.
+url | string | The URL of the API endpoint used to retrieve this list.
+
 ##### Response code
+###### Success code
+**200** : Request successfully received and processed.
+
+###### Error code
+**401** : Unauthorized due to invalid / no API Key provided.
+**500** : Server error.
 
 #### Create a coupon
 
