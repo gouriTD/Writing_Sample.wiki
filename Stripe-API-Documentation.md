@@ -183,12 +183,11 @@ url | string | The URL of the API endpoint used to retrieve this list.
 **200** : Request successfully received and processed.
 
 ###### Error code
-**401** : Unauthorized due to invalid / no API Key provided.
+**401** : Unauthorized due to invalid / no API Key provided.  
 **500** : Server error.
 
 #### Create a coupon
-
-This API creates a coupon.
+Creates a new coupon and returns the unique `couponId` if the operation is successful.”
 
 ##### End point
 ##### Sample request
