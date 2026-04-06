@@ -3,8 +3,8 @@
 1. [Introduction]()
 2. [How it works?]()
 3. [Authentication]()
-4. [Functionalities]()
-   4.1 [Balance]()
+4. [Functionalities]()  
+   4.1 [Balance]()  
    4.2 [Coupon]()
 ## Introduction
 
