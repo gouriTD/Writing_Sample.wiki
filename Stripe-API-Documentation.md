@@ -25,7 +25,7 @@ Follow the below steps for authentication:
 3) Navigate to Developer>API keys
 4) Copy the `Secret key` from the 'Standard keys' section.
 
-All API requests must include the `Secret key` in the Authorization header using Bearer token authentication.
+All API requests must include the `Secret key` in the Authorization header using `Bearer token` authentication.
 
 ### Example
 ``` https
@@ -39,15 +39,85 @@ The Stripe API supports the following functionalities:
 - Create, update, retrieve, delete, and list Coupons
 
 ### Balance
-#### Overview
-#### Endpoint
+#### Overview  
+This API retrieves the user's current balance. The response contains only data permitted by the provided API key.
+
+#### Endpoint  
+/v1/balance
+
 #### sample request
+`GET https://api.stripe.com/v1/balance`
+
 #### Request parameters
+##### Query Params  
+
+| parameter | type | description | required |
+| --------- | ---- | ----------- | -------- |
+| expand[0] | string | Specifies which fields in the response should be expanded | optional |
+| expand[1] | string | Specifies which fields in the response should be expanded | optional |
+
+#### Example code  
+``` curl
+curl --location 'https://api.stripe.com//v1/balance' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: [[Authorization-masked-secret]]'
+```
 #### sample response
+
+```JSON
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "refund_and_dispute_prefunding": {
+        "available": [
+            {
+                "amount": 0,
+                "currency": "usd"
+            }
+        ],
+        "pending": [
+            {
+                "amount": 0,
+                "currency": "usd"
+            }
+        ]
+    }
+}
+```
 #### Response parameters
+| field | type | description |
+| ------ | ---- | ----------- |
+| object | string | type of data response holds, eg: balance |
+| available | array | the current available balance, currency type of the account |
+| livemode | boolean | active or inactive |
+| refund_and_dispute_prefunding | object | additional information related to any refunds pending with the account | 
+
 #### Response code
 ##### Success status code
+**200** : Request received and processed successfully.
 ##### Error codes
+
+**401** : No/invalide API Key provided.
+**500** : Server error.
 
 ### Coupons 
 
+This is a collection of APIs giving 
