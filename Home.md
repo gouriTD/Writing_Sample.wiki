@@ -7,7 +7,7 @@ Through this portfolio I am showcasing my work in API documentation, developer g
 ## 🔹 Featured Work
 
 ### 1. API Documentation
-- Covers endpoints, authentication, request/response examples
+- Covers endpoints, authentication, request/response examples  
 👉 [Stripe API Documentation]()
 
 ### 2. Developer Guide
