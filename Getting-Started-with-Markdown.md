@@ -1,5 +1,6 @@
 # Getting Started with Markdown
 > This page describes different formatting elements used in Markdown.  
+> It serves as a reference guide for both beginners and advanced Markdown users. 
 > *Read time 5 mins*
 
 # Table of contents:
