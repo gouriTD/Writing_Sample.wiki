@@ -37,9 +37,3 @@ With 12 years of experience in software engineering, I specialize in creating de
 - OpenAPI / Swagger
 - DITA XML
 
----
-
-## 🔹 About Me
-12 years in software engineering, now focused on developer documentation and API writing.
-
-
