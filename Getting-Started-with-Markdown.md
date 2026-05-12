@@ -1,4 +1,4 @@
-# Getting started with Markdown
+# Getting Started with Markdown
 > This page describes different formatting elements used in Markdown.  
 > *Read time 5 mins*
 
@@ -7,13 +7,13 @@
 2. [Text Formatting](#text-formatting)
 3. [Code Block](#code-block)
 4. [Tables](#tables)
-6. [Lists](#lists)
-7. [Links](#links)
-8. [Images](#images)
-9. [Emojis](#emojis)
-10. [Youtube video with thumbnail](#youtube-with-thumbnail)
-5. [Contact](#contact-)
-6. [Reference](#references-)
+5. [Lists](#lists)
+6. [Links](#links)
+7. [Images](#images)
+8. [Emojis](#emojis)
+9. [Youtube video with thumbnail](#youtube-with-thumbnail)
+10. [Contact](#contact-)
+11. [Reference](#references-)
 
 ## Headings: 
 > Below shows different heading variations from h1 to h6
@@ -62,10 +62,10 @@
 > An example of a <mark>default table</mark>:  
 
 | Key | Description |
- --- | ---
-| Concept | This is how tables are built using markdown. use the following syntax to achieve the following design |
-| Syntax | For syntax we have to create the heading using |<space><text><space>| , before creating rows with content we need to add the following separator: |<space>---<space>|
-| Variations | This is the default variation of table supported |
+| --- | ----------- |
+| Concept | This demonstrates how tables are created in Markdown. |
+| Syntax | The heading row is created using |<space><text><space>|. Before adding content rows include a separator row using |<space>---<space>|.
+| Variations | This is the default table format in Markdown. |
 
 > The text in the table columns can be <mark>left , centre and right aligned,</mark> eg: shown below:
 
@@ -95,7 +95,7 @@
 | Code block | code sample | written using back ticks |
 
 ## Lists
-> There are 2 variations of lists available, ordered and unordered list , with examples shown below:
+> Markdown supports two types of lists: ordered and unordered.
 
 *Ordered List*
 1. Item 1  
@@ -117,14 +117,14 @@
 [Open Udemy](https://www.udemy.com/)  
 
 ## Images  
-![Aurora](https://github.com/gouriTD/Writing_Sample/blob/main/Aurora_image.jpg)  
+![Aurora sky over mountains](https://github.com/gouriTD/Writing_Sample/blob/main/Aurora_image.jpg)  
 
 > <mark>ℹ️ Markdown does not support image resizing natively. Use HTML <img> tags to control image dimensions as shown below. </mark> 
 <img src="https://github.com/gouriTD/Writing_Sample/blob/main/Aurora_image.jpg" alt="Aurora" width="400" />
 
 ## Emojis
 **I love markdown** 😍  
-**Learning is so enjoying**😇
+**Learning is enjoyable**😇
 
 ## Youtube with thumbnail
 <div align="left">
