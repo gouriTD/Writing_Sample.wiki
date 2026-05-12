@@ -12,8 +12,9 @@
 7. [Images](#images)
 8. [Emojis](#emojis)
 9. [Youtube video with thumbnail](#youtube-with-thumbnail)
-10. [Contact](#contact-)
-11. [Reference](#references-)
+10. [Markdown Best Practices]()
+11. [Contact](#contact-)
+12. [Reference](#references-)
 
 ## Headings: 
 > Below shows different heading variations from h1 to h6
@@ -132,6 +133,16 @@
      <img src="https://i.ytimg.com/vi/hNuAv-42jzY/maxresdefault.jpg" width="300" height="200" alt="thumbnail"/>
    </a>
 </div>
+
+## Markdown Best Practices
+
+- Keep headings consistent.
+- Use descriptive link text.
+- Avoid large paragraphs.
+- Prefer code blocks over inline code for large snippets.
+- Use tables for structured data.
+- Keep line lengths readable.
+- Use bullet lists for step-by-step instructions.
 
 ## Contact :
 **Contact** : [gouri30@gmail.com](mailto:gouri30@gmail.com) 
