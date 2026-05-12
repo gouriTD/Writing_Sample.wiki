@@ -300,12 +300,36 @@ curl --location 'https://api.stripe.com/v1/coupons/<string>' \
 
 
 - Delete coupon
-curl --location --request DELETE 'https://api.stripe.com//v1/coupons/<string>' \
+curl --location --request DELETE 'https://api.stripe.com/v1/coupons/<string>' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
 --header 'Authorization: Bearer sk_***********'
 ```
 ##### Sample response
 ```JSON
+- Retrieve coupon
+{
+  "id": "SUMMER20",
+  "object": "coupon",
+  "amount_off": null,
+  "created": 1715000000,
+  "currency": null,
+  "duration": "repeating",
+  "duration_in_months": 3,
+  "livemode": false,
+  "max_redemptions": 100,
+  "metadata": {
+    "campaign": "summer_promo_2024"
+  },
+  "name": "Summer 20% Off",
+  "percent_off": 20.0,
+  "redeem_by": 1735689600,
+  "times_redeemed": 42,
+  "valid": true
+}
+```  
+
+```JSON
+- Delete coupon
 {
    "code": "success",
    "message": "request successful"  
