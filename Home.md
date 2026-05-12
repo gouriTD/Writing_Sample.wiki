@@ -19,8 +19,8 @@ With 12 years of experience in software engineering, I specialize in creating de
 
 ### 2. Developer Guide
 - Step-by-step instructions for tool usage  
-👉 [How to use Calculator App](https://github.com/gouriTD/Writing_Sample/wiki/Getting-started-with-Calculator-App)  
-👉 [Getting started with Markdown](https://github.com/gouriTD/Writing_Sample/wiki/Getting-started-with-Markdown)
+👉 [Beginner User Guide for Mobile Calculator App](https://github.com/gouriTD/Writing_Sample/wiki/Beginner-User-Guide-for-a-Mobile-Calculator-App)  
+👉 [Getting Started with Markdown](https://github.com/gouriTD/Writing_Sample/wiki/Getting-started-with-Markdown)
 
 ### 3. Conceptual Documentation  
 - Explains system behavior in simple terms  
