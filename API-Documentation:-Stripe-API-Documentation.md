@@ -3,7 +3,7 @@
 1. [Introduction](#introduction)
 2. [How It Works?](#how-it-works)
 3. [Authentication](#authentication)
-4. [Rate Limiting](#authentication)
+4. [Rate Limiting](#rate-limiting)
 5. [Functionalities](#functionalities)  
    5.1 [Balance](#balance)  
    5.2 [Coupons](#coupons)
