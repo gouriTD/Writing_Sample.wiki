@@ -141,13 +141,13 @@ This API lists available coupons to the user.
 
 ##### End point
 ```https
-GET v1/coupons 
+GET /v1/coupons 
 ```
 ##### Sample request
 ```https
 GET https://api.stripe.com/v1/coupons
 ```
-##### Request parameter
+##### Request parameters
 ###### Query params
 Parameter | Type | Description
 -- | -- | --
@@ -196,7 +196,7 @@ url | string | The URL of the API endpoint used to retrieve this list.
 #### Create a coupon
 Creates a new coupon and returns the unique `couponId` if the operation is successful.
 
-##### End point
+##### Endpoint
 ```https
 POST /v1/coupons
 ```
@@ -204,7 +204,7 @@ POST /v1/coupons
 ```https
 POST https://api.stripe.com/v1/coupons
 ```
-##### Request parameter
+##### Request parameters
 **Request body**
 Parameter | Type | Description
 -- | -- | --
@@ -285,7 +285,7 @@ DELETE /v1/coupons/:couponID - deletes coupon
 GET https://api.stripe.com/v1/coupons/:couponID 
 DELETE https://api.stripe.com/v1/coupons/:couponID
 ```
-##### Request parameter
+##### Request parameters
 ###### Path params
 Param | Type | Description | required |
 ----- | ---- | ----------- | -------- |
@@ -330,7 +330,7 @@ POST /v1/coupons/:coupon
 ```https
 POST https://api.stripe.com/v1/coupons/:couponID
 ```
-##### Request parameter
+##### Request parameters
 ###### Path param
 Param | Type | Description | required |
 ----- | ---- | ----------- | -------- |
