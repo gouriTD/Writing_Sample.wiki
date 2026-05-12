@@ -149,17 +149,17 @@ GET https://api.stripe.com/v1/coupons
 ```
 ##### Request parameters
 ###### Query params
-Parameter | Type | Description
--- | -- | --
-created[gt] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options.
-created[gte] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options.
-created[lt] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options.
-created[lte] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options.
-ending_before | string  | A cursor for pagination. Use the object ID to fetch the previous page of results.
-starting_after | string  | A cursor for pagination. Use the object ID to fetch the next page of results.
-limit |  integer | Limit the number of objects returned. Range: 1–100, default: 10.
-expand[0] | string | Specifies which fields in the response should be expanded.
-expand[1] | string  | Specifies which fields in the response should be expanded.
+Parameter | Type | Description | Required |
+-- | -- | --- | --- |
+created[gt] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options. | optional |
+created[gte] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options. | optional |
+created[lt] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options. | optional |
+created[lte] | integer  | Filter based on the object’s created field. The value can be a Unix timestamp string or a dictionary with query options. | optional |
+ending_before | string  | A cursor for pagination. Use the object ID to fetch the previous page of results. | optional |
+starting_after | string  | A cursor for pagination. Use the object ID to fetch the next page of results. | optional |
+limit |  integer | Limit the number of objects returned. Range: 1–100, default: 10. | optional |
+expand[0] | string | Specifies which fields in the response should be expanded. | optional |
+expand[1] | string  | Specifies which fields in the response should be expanded. | optional |
 
 ##### Example code
 ```curl
@@ -206,21 +206,21 @@ POST https://api.stripe.com/v1/coupons
 ```
 ##### Request parameters
 **Request body**
-Parameter | Type | Description
--- | -- | --
-amount_off | integer  | The fixed amount to discount, in the smallest currency unit (e.g., cents).
-applies_to[products][0] | string | The first product ID that the coupon applies to.
-applies_to[products][1] | string  | The second product ID that the coupon applies to.
-currency | string  | The currency code (e.g., "USD") for the amount_off.
-duration | string  | Specifies how long the coupon is valid (e.g., "once", "repeating", "forever").
-duration_in_months |  integer | Number of months the coupon applies if duration is "repeating".
-expand[0] | string | Field in the response to expand for additional details.
-expand[1] | string | Another field in the response to expand.
-id | string | The unique identifier for the coupon.
-max_redemptions | integer  | Maximum number of times the coupon can be redeemed.
-name | string | The name of the coupon.
-percent_off | number | The percentage discount applied by the coupon.
-redeem_by | unix_time | The timestamp after which the coupon can no longer be redeemed.
+Parameter | Type | Description | Required |
+--- | --- | --- | ---
+amount_off | integer  | The fixed amount to discount, in the smallest currency unit (e.g., cents). | mandatory |
+applies_to[products][0] | string | The first product ID that the coupon applies to. | mandatory |
+applies_to[products][1] | string  | The second product ID that the coupon applies to. | mandatory |
+currency | string  | The currency code (e.g., "USD") for the amount_off. | mandatory |
+duration | string  | Specifies how long the coupon is valid (e.g., "once", "repeating", "forever"). | mandatory |
+duration_in_months |  integer | Number of months the coupon applies if duration is "repeating". | mandatory |
+expand[0] | string | Field in the response to expand for additional details. | mandatory |
+expand[1] | string | Another field in the response to expand. | mandatory |
+id | string | The unique identifier for the coupon. | mandatory |
+max_redemptions | integer  | Maximum number of times the coupon can be redeemed. | mandatory |
+name | string | The name of the coupon. | mandatory |
+percent_off | number | The percentage discount applied by the coupon. | mandatory |
+redeem_by | unix_time | The timestamp after which the coupon can no longer be redeemed. | mandatory |
 
 ##### Example code
 ```curl
