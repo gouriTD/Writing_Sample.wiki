@@ -1,28 +1,30 @@
-Welcome to the Writing_Sample wiki! 📝
+Welcome to My Technical Writing Portfolio 📝
 
 <img src="https://github.com/gouriTD/Writing_Sample/blob/main/content_wrting.jpg" alt="Description" width="300" height="200" />
 
-Through this portfolio I am showcasing my work in   
+This portfolio showcases my work in:  
 - API documentation, 
 - Developer guides, 
 - Structured technical content,
 - Use of docs as code for documentation.
 
+With 12 years of experience in software engineering, I specialize in creating developer-focused documentation that simplifies complex technical concepts into clear, structured, and user-friendly content.
+
 ## 🔹 Featured Work
 
 ### 1. API Documentation
-- Covers endpoints, authentication, request/response examples  
+- Covers endpoints, authentication, request/response examples, error codes  
 👉 [Stripe API Documentation](https://github.com/gouriTD/Writing_Sample/wiki/API-Documentation:-Stripe-API-Documentation)  
 👉 [OpenWeather API usage for Weather Information](https://github.com/gouriTD/Writing_Sample/wiki/API-Documentation:-Fetching-Weather-Data-by-City-with-OpenWeather-API)
 
 ### 2. Developer Guide
-- Step-by-step instruction for tool usage  
+- Step-by-step instructions for tool usage  
 👉 [How to use Calculator App](https://github.com/gouriTD/Writing_Sample/wiki/Getting-started-with-Calculator-App)  
 👉 [Getting started with Markdown](https://github.com/gouriTD/Writing_Sample/wiki/Getting-started-with-Markdown)
 
 ### 3. Conceptual Documentation  
 - Explains system behavior in simple terms  
-👉 [What is an Api?](https://github.com/gouriTD/Writing_Sample/wiki/What-is-an-API-%3F-A-Beginner-Friendly-Guide)
+👉 [What is an API](https://github.com/gouriTD/Writing_Sample/wiki/What-is-an-API-%3F-A-Beginner-Friendly-Guide)
 
 ### 4. Sample documentation using OpenAPI / Swagger and DITA XML  
 👉 [Documentation with Swagger](https://github.com/gouriTD/Writing_Sample/wiki/API-Documentation:-How-to-use-Swagger--tool-to-document-APIs-%3F)  
@@ -30,7 +32,7 @@ Through this portfolio I am showcasing my work in
 
 ---
 
-## 🔹 Tools & Approach
+## 🔹 Documentation Tools & Technologies
 - Docs-as-Code (Markdown, GitHub)
 - OpenAPI / Swagger
 - DITA XML
