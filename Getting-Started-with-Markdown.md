@@ -1,7 +1,7 @@
 # Getting Started with Markdown
 > This page describes different formatting elements used in Markdown.  
 > It serves as a reference guide for both beginners and advanced Markdown users.  
-> *Read time 5 mins*
+> *Read time: 5 mins*
 
 # Table of contents:
 1. [Headings](#headings)
@@ -66,7 +66,7 @@
 | Key | Description |
 | --- | ----------- |
 | Concept | This demonstrates how tables are created in Markdown. |
-| Syntax | The heading row is created using |<space><text><space>|. Before adding content rows include a separator row using |<space>---<space>|.
+| Syntax | The heading row is created using `| text |`. Before adding content rows include a separator row using `| --- |`. |
 | Variations | This is the default table format in Markdown. |
 
 > The text in the table columns can be <mark>left , centre and right aligned,</mark> eg: shown below:
@@ -102,9 +102,9 @@
 *Ordered List*
 1. Item 1  
 2. Item 2   
-   2.1 Item 2.1  
-   2.2 Item 2.2  
-   2.3 Item 2.3  
+   1. Item 2.1  
+   2. Item 2.2  
+   3. Item 2.3  
 
 *Unordered List*
 - Item1  
