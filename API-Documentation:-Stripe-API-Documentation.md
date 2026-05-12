@@ -40,8 +40,6 @@ Authorization: Bearer sk_*********
 ```
 ## Functionalities
 The Stripe API supports the following functionalities:
-- Create, update, retrieve, delete, and generate account links for Accounts
-- Create, list, and update Application Fee Refunds
 - Retrieve the account balance
 - Create, update, retrieve, delete, and list Coupons
 
@@ -376,10 +374,27 @@ curl --location --request POST 'https://api.stripe.com/v1/coupons/<string>' \
 ##### Sample response
 ```JSON
 {
-   "code": "success",
-   "message": "request successful"  
+  "id": "SUMMER20",
+  "object": "coupon",
+  "amount_off": null,
+  "created": 1715000000,
+  "currency": null,
+  "duration": "repeating",
+  "duration_in_months": 3,
+  "livemode": false,
+  "max_redemptions": 100,
+  "metadata": {
+    "campaign": "summer_promo_2024"
+  },
+  "name": "Summer 20% Off — Updated",
+  "percent_off": 20.0,
+  "redeem_by": 1735689600,
+  "times_redeemed": 42,
+  "valid": true
 }
 ```
+> Here **Update** endpoint only updates the name field of the coupon.  
+
 ##### Response code
 ###### Success status code
 **200** : Request received and processed successfully.
