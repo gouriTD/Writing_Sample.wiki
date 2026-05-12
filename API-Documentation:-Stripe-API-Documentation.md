@@ -231,7 +231,7 @@ curl --location --request POST 'https://api.stripe.com/v1/coupons' \
 {
   "id": "coup_12345",
   "object": "coupon",
-  "amount_off": 500, 
+  "amount_off": null, 
   "currency": "USD",
   "percent_off": 20,
   "duration": "repeating",
@@ -338,7 +338,7 @@ curl --location --request DELETE 'https://api.stripe.com/v1/coupons/<string>' \
 **200** : Request received and processed successfully.
 
 ###### Error codes
-**404** : Coupon ID missing.  
+**404** : Coupon not found.  
 **500** : Server error. 
 
 #### Update a coupon by its ID
@@ -354,16 +354,18 @@ POST https://api.stripe.com/v1/coupons/:couponID
 ```
 ##### Request parameters
 ###### Path param
-Param | Type | Description | required |
+Param | Type | Description | Required |
 ----- | ---- | ----------- | -------- |
 couponID | string | coupon's ID | mandatory |
 
 ###### Body
-Parameter | Type | Description
--- | -- | --
-expand[0] | string | Specifies a response field to expand for additional details.
-expand[1] | string | Specifies another response field to expand in the response.
-name | string | The name of the coupon.
+Parameter | Type | Description | Required |
+-- | -- | -- | --
+expand[0] | string | Specifies a response field to expand for additional details. | optional |
+expand[1] | string | Specifies another response field to expand in the response. | optional |
+name | string | The name of the coupon. | optional |
+
+> All the fields for **Update** payload are optional. To make the request meaningful provide at least one field value.
 
 ##### Example code
 ```curl
@@ -400,5 +402,5 @@ curl --location --request POST 'https://api.stripe.com/v1/coupons/<string>' \
 **200** : Request received and processed successfully.
 
 ###### Error codes
-**404** : Coupon ID missing.  
+**404** : Coupon not found.  
 **500** : Server error. 
