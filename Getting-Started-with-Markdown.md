@@ -18,7 +18,7 @@
 12. [Reference](#references-)
 
 ## Headings: 
-> Below shows different heading variations from h1 to h6
+> Below are different heading variations from h1 to h6
 
 # heading - h1
 ## heading - h2
@@ -69,7 +69,7 @@
 | Syntax | The heading row is created using `| text |`. Before adding content rows include a separator row using `| --- |`. |
 | Variations | This is the default table format in Markdown. |
 
-> The text in the table columns can be <mark>left , centre and right aligned,</mark> eg: shown below:
+> Table text can be <mark>left, centre or right aligned.</mark>  Example are shown below:
 
 *Example 1: <mark>left aligned text</mark>*
 
@@ -126,7 +126,7 @@
 
 ## Emojis
 **I love markdown** 😍  
-**Learning is enjoyable**😇
+**Learning is enjoyable** 😇
 
 ## Youtube with thumbnail
 <div align="left">
@@ -140,7 +140,7 @@
 - Keep headings consistent.
 - Use descriptive link text.
 - Avoid large paragraphs.
-- Prefer code blocks over inline code for large snippets.
+- Prefer code block over inline code for large snippets.
 - Use tables for structured data.
 - Keep line lengths readable.
 - Use bullet lists for step-by-step instructions.
