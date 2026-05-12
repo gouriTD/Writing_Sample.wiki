@@ -139,7 +139,7 @@ This API collection enables users to:
 
 This API lists available coupons to the user.
 
-##### End point
+##### Endpoint
 ```https
 GET /v1/coupons 
 ```
@@ -208,19 +208,19 @@ POST https://api.stripe.com/v1/coupons
 **Request body**
 Parameter | Type | Description | Required |
 --- | --- | --- | ---
-amount_off | integer  | The fixed amount to discount, in the smallest currency unit (e.g., cents). | mandatory |
-applies_to[products][0] | string | The first product ID that the coupon applies to. | mandatory |
-applies_to[products][1] | string  | The second product ID that the coupon applies to. | mandatory |
-currency | string  | The currency code (e.g., "USD") for the amount_off. | mandatory |
+amount_off | integer  | The fixed amount to discount, in the smallest currency unit (e.g., cents). | mandatory if `percent_off` not set |
+applies_to[products][0] | string | The first product ID that the coupon applies to. | optional  |
+applies_to[products][1] | string  | The second product ID that the coupon applies to. | optional  |
+currency | string  | The currency code (e.g., "USD") for the amount_off. | mandatory if `amount_off` is set |
 duration | string  | Specifies how long the coupon is valid (e.g., "once", "repeating", "forever"). | mandatory |
-duration_in_months |  integer | Number of months the coupon applies if duration is "repeating". | mandatory |
-expand[0] | string | Field in the response to expand for additional details. | mandatory |
-expand[1] | string | Another field in the response to expand. | mandatory |
-id | string | The unique identifier for the coupon. | mandatory |
-max_redemptions | integer  | Maximum number of times the coupon can be redeemed. | mandatory |
-name | string | The name of the coupon. | mandatory |
-percent_off | number | The percentage discount applied by the coupon. | mandatory |
-redeem_by | unix_time | The timestamp after which the coupon can no longer be redeemed. | mandatory |
+duration_in_months |  integer | Number of months the coupon applies if duration is "repeating". | mandatory if `duration` is "repeating" |
+expand[0] | string | Field in the response to expand for additional details. | optional  |
+expand[1] | string | Another field in the response to expand. | optional  |
+id | string | The unique identifier for the coupon. | optional |
+max_redemptions | integer  | Maximum number of times the coupon can be redeemed. | optional  |
+name | string | The name of the coupon. | optional |
+percent_off | number | The percentage discount applied by the coupon. | mandatory if `amount_off` not set |
+redeem_by | unix_time | The timestamp after which the coupon can no longer be redeemed. | optional |
 
 ##### Example code
 ```curl
@@ -275,7 +275,7 @@ expand | array | List of response fields that can be expanded.
 #### Retrieve, delete a coupon by its ID
 These API endpoints retrieves and deletes coupon by their ID.
 
-##### End point
+##### Endpoint
 ```https
 GET /v1/coupons/:couponID - retrieves coupon
 DELETE /v1/coupons/:couponID - deletes coupon
@@ -346,7 +346,7 @@ curl --location --request DELETE 'https://api.stripe.com/v1/coupons/<string>' \
 #### Update a coupon by its ID
 This API updates the details of a coupon specified by its `couponId`.
 
-##### End point
+##### Endpoint
 ```https
 POST /v1/coupons/:coupon
 ```
