@@ -3,9 +3,10 @@
 1. [Introduction](#introduction)
 2. [How It Works?](#how-it-works)
 3. [Authentication](#authentication)
-4. [Functionalities](#functionalities)  
-   4.1 [Balance](#balance)  
-   4.2 [Coupons](#coupons)
+4. [Rate Limiting](#authentication)
+5. [Functionalities](#functionalities)  
+   5.1 [Balance](#balance)  
+   5.2 [Coupons](#coupons)
 ## Introduction
 
 The Stripe API is a collection of RESTful APIs, that enables developers to integrate online payment and financial services into their applications.
@@ -38,6 +39,37 @@ All API requests must include the `Secret key` in the Authorization header using
 ``` https
 Authorization: Bearer sk_*********
 ```
+## Rate Limiting  
+The Stripe API enforces rate limits to ensure stability and fair usage across all consumers. When a rate limit is exceeded, the API returns a 429 Too Many Requests response.
+
+### Limits
+Stripe applies rate limits per secret key. The default limit is <mark>100 read requests per second</mark> and <mark>100 write requests per second in live mode</mark>. Test mode limits are lower.
+
+### How to handle 429 responses
+When you receive a 429 response, the API includes a Retry-After header indicating how many seconds to wait before retrying.
+
+**Steps:**
+
+1) Receive a 429 response.
+2) Wait until the duration specified in the Retry-After header elapses.
+3) Retry the request.
+4) If another 429 is received, double the wait time before retrying again.
+5) Repeat until the request succeeds or a maximum retry limit is reached.
+
+### Sample 429 response
+``` JSON
+{
+  "error": {
+    "code": "rate_limit",
+    "doc_url": "https://stripe.com/docs/error-codes/rate-limit",
+    "message": "Too many requests hit the API too quickly.",
+    "type": "invalid_request_error"
+  }
+}
+```
+### Response code
+**429 :** Rate limit exceeded. Too many requests sent in a given timeframe.
+
 ## Functionalities
 The Stripe API supports the following functionalities:
 - Retrieve the account balance
