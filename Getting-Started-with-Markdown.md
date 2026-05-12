@@ -12,7 +12,7 @@
 7. [Images](#images)
 8. [Emojis](#emojis)
 9. [Youtube video with thumbnail](#youtube-with-thumbnail)
-10. [Markdown Best Practices]()
+10. [Markdown Best Practices](#markdown-best-practices)
 11. [Contact](#contact-)
 12. [Reference](#references-)
 
