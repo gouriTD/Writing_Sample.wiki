@@ -32,6 +32,7 @@ With 12 years of experience in software engineering, I specialize in creating de
 👉 [Documentation with DITA XML](https://github.com/gouriTD/Writing_Sample/wiki/DITA-xml-documentation-sample)
 
 ### 5. Process Visualization & Infographics  
+
 👉 [Technical Writing Style Guide](https://github.com/gouriTD/Writing_Sample/wiki/Technical-writing-Style-guide:-Infographic)  
 👉 [Pillars of Technical Writing](https://github.com/gouriTD/Writing_Sample/wiki/Pillars-of-Technical-Writing:-Infographic)  
 ---
